@@ -1,4 +1,4 @@
-## Hi there 👋
+## Hi there
 
 I'm sebhdz. I build full-stack applications, always shipping cool stuff.
 ```text
